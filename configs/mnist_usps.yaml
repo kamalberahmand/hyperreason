@@ -1,0 +1,27 @@
+# Per-benchmark run settings.
+# NOTE: epochs / batch / warmup below are STARTING POINTS, not the values
+# behind Table II of the paper. Replace them with your training configuration.
+
+dataset: mnist_usps
+epochs: 300
+batch_size: 256
+lr: 1.0e-3
+knn: 10
+warmup: 30
+
+# model (paper, Section VI-A2)
+latent_dim: 256
+recurrent_dim: 64
+steps: 3
+inner_steps: 1
+tau: 0.1
+c_min: 0.1
+c_max: 5.0
+eta_max: 0.5
+
+# objectives (Eq. 33)
+lam: 1.0
+mu: 0.5
+teacher: weighted
+
+# TODO: beta, beta_H, tau_p, rho, rho_H, rho_s, rho_p, rho_g, m, m_p, s_min
